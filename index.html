@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>movies Search app</title>
+    <link rel="stylesheet" href="style.css" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200&icon_names=search"
+    />
+  </head>
+  <body>
+    <div class="h-dvh w-dvw bg-[#0e1421] overflow-x-auto">
+
+      <nav class=" pt-3">
+        <div class=" h-10 w-full flex justify-between items-center">
+          <h5 class=" font-bold h-full ml-5 text-3xl text-amber-300 w-2/12 cursor-pointer">WELCOME !</h5>
+
+          <div class=" w-5/10 h-full flex justify-around items-center">
+            <input type="text" placeholder="Seacrh Your movies" class="w-full h-full text-center text-2xl outline-none border border-amber-300 rounded-l-2xl text-amber-50 cursor-pointer" value=""/>
+            <button id = "searchBtn" class="flex justify-center items-center w-1/10 rounded-r-2xl border border-amber-300 h-full cursor-pointer">
+              <img src="./svgs/search-svgrepo-com.svg" width="30px" height="30px">
+            </button>
+          </div>
+
+          <button id = "deleteBtn" class="flex justify-center items-center w-1/10 h-full cursor-pointer">
+            <img src="./svgs/delete-svgrepo-com.svg" width="30px" height="30px">
+          </button>
+            
+          <div class="flex justify-around items-center text-xl font-bold  h-full w-3/10 ">
+            <p class="text-amber-50 cursor-pointer">HOME</p>
+            <p class="text-amber-50 cursor-pointer">ABOUT</p>
+            <p  class="text-amber-50 cursor-pointer">CONTACTS -></p>
+            
+          </div>
+          <div class=" flex justify-around items-center mr-5 w-1/10 h-full cursor-pointer">
+            <a href="https://github.com/sagarIDK" target="_blank"><img src="./svgs/github-142-svgrepo-com.svg" alt="err" width="30px" height="30px" ></a>
+            <a href="https://www.instagram.com/sagar.mandal__/" target="_blank"><img src="./svgs/instagram-svgrepo-com.svg" width="30px" height="30px alt="err" ></a>
+            
+          </div>
+        </div>
+      </nav>
+
+      <main class="w-full h-9/10  flex justify-center items-center">
+        <div class="border-2 border-amber-300 h-8/10 w-6/10 rounded-2xl flex justify-center items-center">
+            <div class=" w-5/10 h-8/10 flex justify-center item">
+              <div class="w-6/10 h-full text-center border-4 border-cyan-500 overflow-hidden flex justify-center rounded-2xl text-amber-50 object-fill">
+                <img id="poster" class = "overflow-hidden" src="pexels-bobelnuk-33987626.jpg" >
+              </div>
+            </div>
+            <div class=" w-6/10 h-full flex justify-center item py-2">
+              <div class=" overflow-hidden w-9/10 h-full text-center flex-col text-amber-50 px-3.5 justify-evenly">
+                  <p class="text-2xl font-bold text-center py-3.5">DETAILS -></p>
+                  <p class="movie-info text-left py-5 text-xl font-bold">Title : </p>
+                  <p class="movie-info text-left py-5 text-xl font-bold"> Director : </p>
+                  <p class="movie-info text-left py-5 text-xl font-bold">Runtime : </p>
+                  <p class="movie-info text-left py-5 text-xl font-bold">Year of launch : </p>
+                  <p class="movie-info text-left py-5 text-xl font-bold">IMDB ratings : </p>
+              </div>
+            </div>
+        </div>
+      </main>
+      <hr class="borde border-amber-50 ">
+
+      <footer class=" w-full h-3/10 text-amber-50 flex justify-around">
+          <div>
+            <h6 class="font-bold py-3 text-2xl">Explore</h6>
+            <p>OUR WORK</p>
+            <p>ABOUT US</p>
+            <p>SHOP</p>
+            <p>REACH OUT</p>
+          </div>
+          <div>
+            <h6 class="font-bold py-3 text-2xl">FOLLOW</h6>
+            <p><a href="https://www.instagram.com/sagar.mandal__/" target="_blank">INSTAGRAM</a></p>
+            <p><a href="https://www.linkedin.com/in/sagar-mandal-1656a23a9" target="_blank">LINKEDIN</a></p>
+            <p><a href="https://github.com/sagarIDK" target="_blank">GITHUB</a></p>
+          </div>
+          <div>
+            <h6 class="font-bold py-4 text-2xl">CONTACTS</h6>
+            <p><a href="mailto:sagarmandal5678.gmail.com" target="_blank">E-mail</a></p>
+          </div>
+      </footer>
+      <div class="text-[#9f9f9f]">
+        <p class="text-xl font-black text-center">&copy; 2026 MyWebsite. All rights reserved.</p>
+        <p class="text-xl font-black text-center "> Made with Love <span class="text-red-700">&hearts;</span> </p>
+      </div>
+    </div>
+  <script src="script.js"></script>
+  </body>
+</html>
